@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+hiretrack.db
+uploads/
+.env
+.streamlit/secrets.toml
